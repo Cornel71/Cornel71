@@ -1,4 +1,4 @@
-# Hi there, I'm Cornel71! 👋
+# Hi there, I'm Cornel-Mihai Badea! 👋
 
 <div align="center">
   <p>🚀 | Open Source Enthusiast | </p>
